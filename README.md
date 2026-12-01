@@ -51,9 +51,9 @@ Model performance is assessed using a separate offline evaluation dataset.
 
 ### Data Availability
 
-Due to the large volume of the original video dataset, only a representative subset is provided in this repository.
+A representative subset of the image data and corresponding annotations used in this study is provided in this repository. Due to repository storage limitations, the complete image dataset and annotations are not included. The original video data are not publicly available due to data-sharing restrictions associated with the commercial pig farm.
 
-Additional data may be available from the corresponding author upon reasonable request, subject to applicable data-sharing permissions and restrictions.
+For inquiries regarding data access, please contact the second author:
 
 **Contact:** Zhenhua Ye (yezhenhua@stu.scau.edu.cn)
 
