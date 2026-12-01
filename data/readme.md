@@ -104,9 +104,9 @@ The class IDs are consistently defined as:
 
 ## 5. Data Availability
 
-Due to the large size of the original dataset, **only a portion of the annotated evaluation images and their corresponding label files is provided in this repository. The detection video sequences are not publicly released here.**
+Due to repository storage limitations, only a portion of the annotated evaluation images and their corresponding label files is provided in this repository. The original video sequences are not publicly available due to data-sharing restrictions associated with the commercial farm recordings.
 
-To request access to the complete dataset, including the video sequences and remaining evaluation data, please contact the authors at **yezhenhua@stu.scau.edu.cn**. Data sharing is subject to applicable permissions and restrictions associated with the commercial farm recordings.
+For inquiries regarding access to additional evaluation images, label files, or video data, please contact the second author at yezhenhua@stu.scau.edu.cn. Access to additional data is subject to applicable permissions and data-sharing restrictions.
 
 ## 6. Citation
 
