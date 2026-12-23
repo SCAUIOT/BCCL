@@ -13,7 +13,7 @@ To address these challenges, we propose Behaviour-aware Cloud-Edge Continual Lea
 
 BCCL consists of three main components:
 
-- **Behavior-aware sample selection:** Identifies informative video frames based on prediction confidence and pig behavioural activity, reducing redundant data transmission.
+- **Behaviour-aware sample selection:** Identifies informative video frames based on prediction confidence and pig behavioural activity, reducing redundant data transmission.
 - **Cloud-side continual learning:** Combines teacher-generated pseudo-labels with replay of labelled data from the original training domain to support model adaptation while mitigating catastrophic forgetting.
 - **model management and deployment:** Uses scene fingerprints to retrieve suitable historical models for initialization and employs confidence-based candidate model screening to inform deployment decisions.
 
@@ -27,7 +27,7 @@ The overall architecture of BCCL is illustrated below.
 
 Representative pig detection results are presented under four monitoring conditions: Day, Night, Feeding, and Light.
 
-The detected behaviors include standing (red), lying (green), and eating (blue).
+The detected Behaviours include standing (red), lying (green), and eating (blue).
 
 ### Day and Night
 
@@ -65,16 +65,16 @@ Across 12 monitoring scenarios, BCCL achieves the following average performance:
 |---|---:|
 | mAP50 | 74.26% |
 | BehAcc@50 | 91.79% |
-| mAP50 improvement over Source-only | +5.81 percentage points |
+| mAP50 improvement over baseline | +5.81 percentage points |
 
-Compared with the Full-upload strategy, the proposed behavior-aware sample selection achieves:
+Compared with the All Frames strategy, the proposed Behaviour-aware sample selection achieves:
 
 - **85.67% reduction** in data transmission.
 - **3.99 percentage points improvement** in average mAP50.
 
 ## Code
 
-The repository is intended to provide the core implementation of BCCL, including behavior-aware sample selection, cloud-side continual learning, and history-aware deployment.
+The repository is intended to provide the core implementation of BCCL, including Behaviour-aware sample selection, cloud-side continual learning, and history-aware deployment.
 
 Detailed installation and execution instructions will be provided with the code release.
 
