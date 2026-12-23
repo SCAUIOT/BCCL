@@ -82,7 +82,7 @@ Detailed installation and execution instructions will be provided with the code 
 
 If you find this work useful, please consider citing our paper:
 
-**Edge-Cloud Collaborative Continual Learning in Smart Livestock Monitoring**
+**Cloud-Edge Collaborative Continual Learning in Smart Livestock Monitoring**
 
 The complete citation information will be added after publication.
 
