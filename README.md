@@ -47,7 +47,7 @@ The experimental data were collected from an operational commercial pig farm in 
 
 The experiments use 36 selected video sequences covering three pig growth stages (T1, T2, and T3). Each growth stage includes four representative monitoring conditions: Day, Night, Feeding, and Light.
 
-Model performance is assessed using a separate offline evaluation dataset.
+Model performance was evaluated using a separate offline evaluation dataset consisting of 2,400 manually annotated images from video segments not used for continual learning.
 
 ### Data Availability
 
