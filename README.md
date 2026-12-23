@@ -21,7 +21,7 @@ BCCL consists of three main components:
 
 The overall architecture of BCCL is illustrated below.
 
-![BCCL Framework](show/fig2.tif)
+![BCCL Framework](show/fig2.png)
 
 ## Qualitative Results
 
