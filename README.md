@@ -27,7 +27,7 @@ The overall architecture of BCCL is illustrated below.
 
 Representative pig detection results are presented under four monitoring conditions: Day, Night, Feeding, and Light.
 
-The detected Behaviours include standing (red), lying (green), and eating (blue).
+The detected behaviours include standing (red), lying (green), and eating (blue).
 
 ### Day and Night
 
@@ -76,7 +76,7 @@ Compared with the All Frames strategy, the proposed Behaviour-aware sample selec
 
 The repository is intended to provide the core implementation of BCCL, including Behaviour-aware sample selection, cloud-side continual learning, and history-aware deployment.
 
-Detailed installation and execution instructions will be provided with the code release.
+For installation instructions, experiment configurations, and execution commands, please refer to the [Cloud-Edge Experiment Guide](code/cloud_edge/README.md).
 
 ## Citation
 
