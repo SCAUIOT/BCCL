@@ -1,21 +1,21 @@
 
 # BCCL
 
-**Official implementation for the paper "Edge-Cloud Collaborative Continual Learning in Smart Livestock Monitoring".**
+**Official implementation for the paper "Cloud-Edge Collaborative Continual Learning in Smart Livestock Monitoring".**
 
 **Authors:** Zusheng Zhang, Zhenhua Ye, Ling Yin, Yinjie Kuang, Sumin Zhang, Rongjin Jiang
 
 ## Overview
 
-Long-term smart livestock monitoring faces challenges arising from data distribution shifts caused by livestock growth, illumination variations, and changing monitoring conditions, leading to performance degradation of edge detection models.
+Long-term livestock monitoring faces challenges caused by changes in data distribution associated with animal growth, illumination variations, and changing farm conditions. These changes may degrade the performance of object detection models deployed at the edge. Updating deployed models using newly collected video data also incurs communication and computational costs.
 
-To address these challenges, we propose a **Behavior-aware Cloud-edge Continual Learning (BCCL)** framework for long-term smart livestock monitoring.
+To address these challenges, we propose Behaviour-aware Cloud-Edge Continual Learning (BCCL), a framework for long-term livestock monitoring.
 
 BCCL consists of three main components:
 
-- **Behavior-aware sample selection:** Selects informative samples based on prediction confidence and livestock behavioral activity to reduce data transmission.
-- **Cloud-side continual learning:** Combines teacher-guided pseudo-supervision and source-domain replay to support model adaptation while retaining previously learned detection capabilities.
-- **History-aware deployment:** Utilizes historical models and shadow validation to support model deployment decisions.
+- **Behavior-aware sample selection:** Identifies informative video frames based on prediction confidence and pig behavioural activity, reducing redundant data transmission.
+- **Cloud-side continual learning:** Combines teacher-generated pseudo-labels with replay of labelled data from the original training domain to support model adaptation while mitigating catastrophic forgetting.
+- **model management and deployment:** Uses scene fingerprints to retrieve suitable historical models for initialization and employs confidence-based candidate model screening to inform deployment decisions.
 
 ## Framework
 
